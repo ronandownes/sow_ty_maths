@@ -1,88 +1,82 @@
-# Transition Year Mathematics — Scheme of Work
+# A personal design for TY Mathematics
 
 **Author:** Ronan Downes  
-**Version:** Draft 0.1 · 30 November 2026  
-**Status:** Planning framework and initial module menu. Add the school timetable and agreed dates before treating this as the year plan.
+**Version:** Draft 0.2 · 1 December 2026  
+**Purpose:** A flexible programme design and interview position for use in any suitable school. It is not a scheme written for a named school or timetable.
 
-## 1. Does the SOW need learning outcomes?
+## My starting point
 
-Yes: each module should have clear, student-facing learning outcomes written for this TY programme. The 2024 Transition Year Programme Statement says classroom approaches should be aligned with learning outcomes and support students’ development across the four Student Dimensions.
+I would make TY Maths a year in which students use mathematics with purpose: to make decisions, test claims, model situations and explain what they find. I would keep enough continuity to strengthen important mathematical knowledge, but I would not use TY simply to start the Leaving Certificate course early or to repeat a textbook sequence.
 
-The Statement does not provide a separate national list of TY Mathematics outcomes. These outcomes are therefore local teaching outcomes, not official NCCA outcomes. They should connect to the TY Programme Statement and to students’ prior and future learning, without using TY simply to spread the Leaving Certificate course over three years.
+The programme would be active and mathematically serious, with room for curiosity, choice, collaboration and reflection. A real-world context would be a reason to do mathematics, not a reason to avoid the mathematics.
 
-A separate LO document is unnecessary. Put the outcomes in the SOW beside the learning experiences, SOLO progression and evidence of learning.
+## Design principles
 
-## 2. National design parameters
+1. **Start with the students and the school context.** I would speak with the TY coordinator and colleagues, find out what students are interested in, check their prior learning and confidence, and learn what the school’s TY programme already offers.
+2. **Plan from outcomes and experiences.** Each module would have a clear question, a small number of student-facing learning outcomes, useful mathematical content and evidence showing what students can now do.
+3. **Use SOLO to plan increasing depth.** Students first work with one relevant idea, then coordinate several ideas, connect them to make a reasoned decision, and finally test or transfer their model when assumptions change.
+4. **Make problem-solving visible.** Students understand a problem, plan a route, try it, look back at what worked, and decide what they can use next time. Pólya’s “look back” is part of the learning, including after a routine exercise.
+5. **Offer support and challenge together.** I would use short diagnostics, worked examples and scaffolds, then offer a more open or unfamiliar extension to students ready for it. If a student already knows the method, the next step is deeper reasoning or transfer.
+6. **Assess learning as it develops.** I would use questioning, draft work, short checks, shared success criteria, feedback, peer and self-assessment, and individual reflection. A group product would not hide what each student understands.
 
-The current reference is the NCCA’s 2024 Transition Year Programme Statement, introduced across schools from September 2025.
+## The national frame
 
-The whole TY programme should support development across these four Student Dimensions:
+The 2024 TY Programme Statement gives schools flexibility to design a programme for their context. The whole programme should support the four Student Dimensions: **Personal Growth**, **Being a Learner**, **Civic and Community Engagement**, and **Career Exploration**. Its Curriculum Dimensions are **Components**, **Teaching and Assessment**, **Recognising and Reporting**, and **Reflection and Renewal**.
 
-- **Personal Growth**
-- **Being a Learner**
-- **Civic and Community Engagement**
-- **Career Exploration**
+The Statement limits the class-time allocation for Mathematics to two hours per week, while allowing schools to build on learning through additional TY components or other areas of learning. I would plan maths-rich projects with the TY coordinator so that the timetable and programme structure remain clear. I would also keep TY distinct from a three-year delivery of Leaving Certificate specifications.
 
-Its four Curriculum Dimensions are **Components**, **Teaching and Assessment**, **Recognising and Reporting**, and **Reflection and Renewal**. The SOW should show how its maths component contributes to the wider programme; an individual lesson does not need to force all four Student Dimensions into it.
+Each module would have local learning outcomes in the scheme itself. The TY Programme Statement expects teaching and assessment to align with learning outcomes; it does not provide a separate national list of TY Mathematics outcomes. These local outcomes would be clearly identified as mine, not presented as official NCCA wording.
 
-The Statement sets a maximum class-time allocation of **two hours per week for Mathematics**. It also says schools can build on learning through additional TY components or other areas of learning within the Statement’s parameters. A maths-rich cross-curricular project is possible, but its place in the timetable should be agreed with the TY coordinator.
+## A modular programme
 
-TY should remain a distinctive, standalone year. It should not become a three-year delivery of Leaving Certificate subject specifications.
+The modules would be sized to the actual timetable and reviewed as the year develops.
 
-## 3. What the SOW should contain
+### 1. Financial mathematics and tax
 
-For each module, record:
+Students investigate gross and net pay, payslips, tax, VAT, budgeting, price comparisons, interest and consumer choices. The work can connect with Business or Accounting. Revenue’s free TY Introduction to Tax resource offers eight units and a learning journal; a teacher can request a completion certificate for students who complete at least three units.
 
-1. **Purpose and local learning outcomes** — what students will know, do, make or explain.
-2. **Learning sequence** — the key mathematical ideas and how they build.
-3. **SOLO progression** — a route from working with one relevant idea, through connecting several ideas, to explaining a conclusion or transferring the model to a changed situation.
-4. **Learning experiences** — practical problems, investigations, digital tools and student choice.
-5. **Evidence and feedback** — visible work against shared success criteria, with self-assessment, peer feedback and teacher feedback where suitable.
-6. **TY links** — the Student Dimensions and other subject areas that genuinely fit.
-7. **Portfolio evidence and reflection** — an individual record of what the student contributed, learned and would change.
+**Example outcome:** I can use supplied rates and rules to calculate a net-pay figure, explain the deductions and identify the assumptions in my calculation.
 
-SOLO is a planning choice for this SOW, not a requirement in the national TY Statement. Collaboration, extended tasks and projects are expressly supported; the Statement does not require every lesson to be a group project.
+### 2. Data, claims and decisions
 
-## 4. Initial module menu
+Students collect or examine data, choose useful numerical and graphical summaries, question how the data were produced, and communicate a conclusion with its limitations. Topics could come from sport, transport, school life or a question proposed by students.
 
-These are proposed components, not a fixed weekly timetable. They can be selected or combined to suit the school’s TY plan.
+**Example outcome:** I can choose a suitable way to summarise a data set, support a claim with evidence and explain what the data do not show.
 
-### A. Financial maths and tax
+### 3. Airlines, routes and aircraft leasing
 
-Students use mathematics to make sense of income, deductions, tax, VAT, budgeting and everyday financial choices. Work with Business or Accounting where the school timetable allows.
+This is a distinctive Irish context for financial mathematics, modelling and career exploration. Students could investigate a simplified airline decision: which route and aircraft option is most viable under stated assumptions?
 
-Revenue’s free **TY Introduction to Tax** is a ready-made resource with eight units. It includes a learning journal and participation rather than an examination. A teacher can request a module Certificate of Completion for students who complete at least three units; unit-based certificates are available for one or two completed units.
+Teams might compare passenger demand, capacity, occupancy, cost per passenger and simplified lease costs. They can test how the decision changes when demand or costs change, then present and defend a recommendation. Real data can be used where it is reliable and understandable; otherwise, the figures should be labelled as a teaching scenario.
 
-**Example outcome:** Given a worked example and a supplied set of tax rules, I can calculate a net-pay figure, explain the main deductions and identify the assumptions in my calculation.
+**Example outcome:** I can build and check a comparison model, justify a recommendation from its results, and explain which changed assumption could reverse it.
 
-### B. Airlines and aircraft leasing
+### 4. A student-designed mathematical investigation
 
-Use a simplified airline or aircraft-leasing case to bring together percentage, ratio, unit rate, cost comparison, spreadsheet modelling and decision-making. This is a strong Irish context: IDA Ireland identifies aircraft-leasing operators as part of Ireland’s financial-services sector.
+Students choose or refine a question, plan how to investigate it, use appropriate mathematics and technology, and present what they found. Team roles support participation; each student also explains their own mathematical contribution and reflects on the process.
 
-A team could compare two hypothetical aircraft or route options. Students might calculate total cost over a stated period, cost per seat or passenger, a simple break-even point, and how the recommendation changes when passenger numbers or costs change. The figures should be clearly identified as a teaching scenario unless verified real data are being used.
+**Example outcome:** I can help design an investigation, use mathematics to analyse its evidence, communicate a conclusion and identify a limitation or next question.
 
-**Example outcome:** I can build and check a simple comparison model, explain which option it favours under stated assumptions, and describe what change could alter my recommendation.
+## A signature project: airline decision challenge
 
-### C. Collaborative investigation
+Teams receive a short brief and a manageable data set. They decide whether a proposed route is viable using a supplied aircraft capacity, passenger estimates and simplified cost or leasing options. They create a transparent spreadsheet or calculation model, explain the assumptions, test one changed scenario, and present a recommendation.
 
-Students work in teams on a mathematical question chosen from the aviation/finance work or from a school or local context. They agree roles, collect or interpret data, use a spreadsheet or other suitable tool, communicate a conclusion and submit a short individual reflection as well as a shared product.
+The SOLO progression is visible in the work:
 
-**Example outcome:** I can help plan an investigation, use appropriate mathematics to analyse its evidence, and explain both a conclusion and a limitation of the data or model.
+- calculate one relevant cost or rate;
+- combine several costs and quantities;
+- connect them to judge the options;
+- change an assumption and test whether the conclusion still holds.
 
-### D. Portfolio and reflection
+Students can enter through accessible calculations and still reach meaningful decisions. Extensions can involve sensitivity analysis, alternative models or questioning the quality of the data. The final evidence includes a shared presentation and an individual explanation or reflection.
 
-At the end of a component, students select evidence such as an annotated calculation, spreadsheet, project contribution or presentation. They explain what they learned and review a personal goal. This gives the maths work a clear link to the TY portfolio without turning the portfolio into a second maths exam.
+## Evidence, portfolio and review
 
-## 5. SOLO example: aircraft-leasing comparison
+Students would keep selected evidence of learning: an annotated calculation, spreadsheet, investigation, presentation or explanation of a changed approach. They would reflect on what they learned, what they contributed and what they would do differently. This can feed the TY portfolio and broader school reporting without making the portfolio a second maths exam.
 
-- **One idea:** calculate a monthly or per-seat cost from supplied figures.
-- **Several ideas:** calculate costs for each option, including the stated lease term and passenger assumptions.
-- **Connected reasoning:** compare total costs and explain why one option is preferable under the scenario.
-- **Transfer:** change an assumption, test whether the recommendation still holds, and explain the model’s limits.
+I would review the programme using student voice, examples of student work, reflections and discussion with colleagues. I would keep what produced strong mathematical thinking, adapt what did not, and allow the next cohort’s interests and needs to shape some of the work.
 
-A diagnostic opening task can show what students already understand; it is not itself a learning outcome.
-
-## 6. Sources checked
+## Sources
 
 - [NCCA, Transition Year Programme Statement (2024)](https://curriculumonline.ie/getmedia/5849acbf-0326-487a-beec-3db6b5878470/TY-Programme-Statement-ENG-INT.pdf)
 - [Curriculum Online, Renewing your TY and Components Overview Table](https://www.curriculumonline.ie/senior-cycle/transition-year/reflection-and-renewal-toolbox/)
